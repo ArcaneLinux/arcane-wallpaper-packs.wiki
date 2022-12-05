@@ -4,7 +4,7 @@ All of these wallpapers will be rendered in 4K in .PNG to conserve the best qual
 
 ## Wallpaper Pack List
 - [**Stock Pack**](https://github.com/ArcaneLinux/arcane-wallpaper-packs/wiki/Stock-Wallpaper-Pack) - Basically contains all of the unedited stock photos that I use to get my wallpapers.
-- **[Arcane Pack]()** - My Favorite Wallpapers edited for this pack.
+- **[Arcane Pack](https://github.com/ArcaneLinux/arcane-wallpaper-packs/wiki/Arcane-Wallpaper-Pack)** - My Favorite Wallpapers edited for this pack.
 - **Country Pack** - Beautiful scenic views from various countries.
 - **Galactic Pack** - Contains various galaxy wallpapers 
 - **Abstract Pack** - This will contain various abstract art and different 
