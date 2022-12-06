@@ -27,3 +27,36 @@ I don't own any of these wallpapers, but I thought they might be color to includ
 | Lilac (Violet) | ![Lilac Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Violet.png) |
 
 ---
+
+# Download
+Here is the collection for you to download as you see fit!
+
+## Complete Wallpaper Packs
+| Wallpaper Pack | Sample | Screen Resolution | Ratio | Download |
+| - | - | - | - | - |
+| Arcane Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Redwood Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Autumn Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Lemon Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Alpine Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Denim Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Azure Complete Wallpaper Pack | | Varied | Varied | |
+| Arcane Lilac Complete Wallpaper Pack | | Varied | Varied | |
+
+## Redwood Wallpaper Packs
+### Samples
+| 16 x 9 Aspect Ratio | 21 x 9 Aspect Ratio |
+| - | - |
+| Insert Photo Here | Insert Photo Here |
+
+_Note: These samples are using the 1080p versions of the wallpapers._
+
+### Download Links
+| Wallpaper Pack | Screen Resolution | Ratio | Download |
+| - | - | - | - |
+| Wallpaper Pack - 1080p - 16x9 | 1080p | 16 x 9 | |
+| Wallpaper Pack - 1440p - 16x9 | 1440p | 16 x 9 | |
+| Wallpaper Pack - 2160p - 16x9 | 2160p | 16 x 9 | |
+| Wallpaper Pack - 1080p - 21x9 | 1080p | 21 x 9 | |
+| Wallpaper Pack - 1440p - 21x9 | 1440p | 21 x 9 | |
+| Wallpaper Pack - 2160p - 21x9 | 2160p | 21 x 9 | |
