@@ -7,7 +7,7 @@ I don't own any of these wallpapers, but I thought they might be color to includ
 # Color Schemes
 | Color | Hex Code | RGB |
 | - | - | - |
-| Redwood (Red) | **Background**: <br> **Hue Layer**: <br> **Text Color**: | **Background**: <br> **Hue Layer**: <br> **Text Color**: |
+| Redwood (Red) | **Background**: #120C0C <br> **Hue Layer**: #271515 <br> **Text Color**: #CABDBD | **Background**: 18, 12, 12 <br> **Hue Layer**: 39, 21, 21 <br> **Text Color**: 202, 189, 189 |
 | Autumn (Orange) | **Background**: <br> **Hue Layer**: <br> **Text Color**: | **Background**: <br> **Hue Layer**: <br> **Text Color**: |
 | Lemon (Yellow) | **Background**: <br> **Hue Layer**: <br> **Text Color**: | **Background**: <br> **Hue Layer**: <br> **Text Color**: |
 | Alpine (Green)| **Background**: #0C130D <br> **Hue Layer**: #162819 <br> **Text Color**: #BDCAC0 | **Background**: 12, 19, 13 <br> **Hue Layer**: 22, 40, 25 <br> **Text Color**: 189, 202, 192 |
